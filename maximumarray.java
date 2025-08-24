@@ -1,0 +1,16 @@
+public class maximumarray {
+    public static void main(String args[]){
+        int arr[] = {1,8,6,2,5,4,8,3,7};
+        int max = 0;
+        int xaxis = 1;
+        for (int i = 0; i<arr.length; i++) {
+            for(int j = i+1; j<arr.length; j++) {
+                int hight = Math.max(arr[i],arr[j]);
+                
+
+            }
+        }
+
+    }
+    
+}
